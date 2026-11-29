@@ -28,3 +28,12 @@ No commits this window.
 | peak-flow/peaktrack | 1 | chore: commit report 2026-08-13 12:18 UTC |
 
 ---
+
+## 2026-11-29 · window `2026-11-29T06:02:57Z` → `2026-11-29T12:03:16Z`
+**Total commits:** 1
+
+| Repository | Commits | Latest message |
+|---|---|---|
+| peak-flow/peaktrack | 1 | chore: commit report 2026-11-29 06:09 UTC |
+
+---
