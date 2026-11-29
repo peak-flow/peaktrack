@@ -28,3 +28,12 @@ No commits this window.
 | peak-flow/peaktrack | 1 | chore: commit report 2026-08-13 12:18 UTC |
 
 ---
+
+## 2026-11-29 · window `2026-11-28T18:03:17Z` → `2026-11-29T00:03:17Z`
+**Total commits:** 1
+
+| Repository | Commits | Latest SHA | Message |
+|---|---|---|---|
+| peak-flow/peaktrack | 1 | [`dcccdea`](https://github.com/peak-flow/peaktrack/commit/dcccdea9f2e03bee62a5c9930120bcfeaaf0321d) | chore: commit report 2026-11-28 18:06 UTC |
+
+---
