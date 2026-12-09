@@ -6560,3 +6560,13 @@ No commits this window.
 | peak-flow/peaktrack | 1 | chore: commit report 2026-12-08 12:08 UTC |
 
 ---
+
+## 2026-12-09 · window `2026-12-08T18:14:11Z` → `2026-12-09T00:14:11Z`
+
+**Total commits:** 2
+
+| Repository | Commits | Latest message |
+|---|---|---|
+| peak-flow/TypeBridge-Firefox | 2 | docs(firefox): update README, privacy, architecture and notes for Firefox port |
+
+---
